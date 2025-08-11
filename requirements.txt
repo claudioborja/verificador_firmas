@@ -1,0 +1,37 @@
+# Verificador de Firmas SOFTEC 
+# Dependencias principales para el análisis de certificados P12/PFX y generación de PDFs firmados
+
+# GUI Framework
+PyQt5>=5.15.0
+
+# Criptografía y certificados
+cryptography>=41.0.0
+
+# Firma digital de PDFs (PAdES)
+pyHanko>=0.25.0
+pyHanko-certvalidator>=0.26.0
+
+# Generación de códigos QR
+qrcode[pil]>=7.4.0
+
+# Dependencias adicionales incluidas con pyHanko
+# (se instalan automáticamente pero se listan para referencia)
+# click>=8.0.0
+# PyPDF2>=3.0.0
+# asn1crypto>=1.5.0
+# oscrypto>=1.3.0
+# certvalidator>=0.11.1
+# uritools>=4.0.0
+# tzlocal>=4.0.0
+# requests>=2.28.0
+
+# Dependencias del sistema (normalmente ya incluidas en Python)
+# datetime (built-in)
+# logging (built-in)
+# os (built-in)
+# sys (built-in)
+# traceback (built-in)
+# tempfile (built-in)
+# json (built-in)
+# base64 (built-in)
+# io (built-in)
