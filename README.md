@@ -71,3 +71,11 @@ python main.py
 - **Propósito**: Generación de códigos QR con información completa
 - **Formato**: PNG con datos JSON estructurados
 - **Integración**: Base64 embebido en HTML/PDF
+
+---
+
+## 📥 Descarga Directa
+
+[![Descargar Ejecutable](https://img.shields.io/badge/Descargar-Ejecutable%20Windows-blue?style=for-the-badge&logo=download)](https://github.com/claudioborja/verificador_firmas/raw/refs/heads/main/VerificadorFirmasSoftec.exe)
+
+**VerificadorFirmasSoftec.exe** - Versión completa sin necesidad de Python instalado
